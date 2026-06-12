@@ -30,8 +30,7 @@ Setup Instructions
 
 Step 1: Clone the Repository
 Clone the GitHub repository to your local machine:
-git clone https://github.com/dhanushakkari00/weather-monitoring-system-zeotap.git
-cd weather_monis
+
 
 Step 2: Set Up a Virtual Environment (Optional but Recommended)
 Create a virtual environment to isolate dependencies:
